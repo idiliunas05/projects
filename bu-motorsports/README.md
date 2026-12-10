@@ -244,6 +244,8 @@ Discussed how my Arduino code controls the motor and monitors the battery voltag
 
 The presentation went really well, and I received positive feedback on my KiCad schematic, especially the amount of detail I included.
 
+[View Final Schematic](schematics/Onboarding_Schematic_Uno_FINAL.pdf)
+
 **Results:**
 - Successfully completed the final electrical onboarding presentation.
 - Presented and explained my KiCad schematic.
