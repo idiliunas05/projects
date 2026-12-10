@@ -128,8 +128,6 @@ After testing the circuit, I was able to run everything using just the batteries
 
 **Next Steps:** Troubleshoot the MOSFET connections and continue working on the current-sensing and battery-monitoring circuits.
 
----
-
 ## 12/3 — MOSFET Troubleshooting and Circuit Updates
 
 **Objective:** Fix the motor turning on unexpectedly and continue updating the circuit.
@@ -149,8 +147,6 @@ I also continued working on my KiCad schematic, mainly updating the Arduino conn
 - Continued updating the KiCad schematic.
 
 **Next Steps:** Work on battery-voltage monitoring and get usable readings from the LM358 current-sensing circuit.
-
----
 
 ## 12/4 — Battery Monitoring and BMS Programming
 
@@ -174,8 +170,6 @@ I tested both shutdown conditions by temporarily adjusting the thresholds to mak
 - Successfully tested low-voltage and current-signal shutdowns.
 
 **Next Steps:** Connect the circuit to the actual mini-car motor and continue finalizing the Arduino code and KiCad schematic.
-
----
 
 ## 12/6 — Mini-Car Integration and KiCad Updates
 
@@ -202,8 +196,6 @@ One remaining issue was that the 555 timer LED continued blinking even after the
 
 **Next Steps:** Fix the LED blinking issue, test the complete system, and prepare for the final design review.
 
----
-
 ## 12/8 — LED Troubleshooting and Final Circuit Testing
 
 **Objective:** Fix the 555 timer so the LED only blinks when the motor is running.
@@ -227,8 +219,6 @@ After that, I uploaded my full motor-control and monitoring program again and re
 - Verified the three-second delay, ten-second motor run, and automatic stop.
 
 **Next Steps:** Prepare for the final presentation and explain the completed schematic and circuit design.
-
----
 
 ## 12/9 — Final Electrical Onboarding Presentation
 
